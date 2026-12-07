@@ -1,0 +1,54 @@
+{
+  "name": "magpie-tokeny",
+  "version": "0.1.0",
+  "description": "magpie / OpenCode 供应商插件：反代本机 Tokeny 的「内置模型」网关（deepseek-flash、deepseek-v4-pro、kimi-k3、glm-5.3、MiniMax 等），复用本机 Tokeny 登录（DPAPI 解密 + DPoP/PKCE 自动续期），支持账号积分卡片。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "tokeny-core.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "provider",
+    "auth",
+    "tokeny",
+    "deepseek",
+    "kimi",
+    "glm",
+    "minimax"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johorion/magpie-tokeny.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Johorion/magpie-tokeny/issues"
+  },
+  "homepage": "https://github.com/Johorion/magpie-tokeny#readme",
+  "engines": {
+    "node": ">=22"
+  },
+  "magpie": {
+    "name": "Tokeny 内置模型",
+    "icon": "https://tokeny-ai.com/tokeny.png",
+    "maxConcurrency": 4,
+    "providers": [
+      "tokeny"
+    ],
+    "summary": {
+      "zh": "反代本机 Tokeny 的内置模型网关（deepseek-flash、kimi-k3、glm-5.3、MiniMax 等），复用本机登录、DPoP 自动续期，带积分余额卡片。",
+      "en": "Reverse-proxy Tokeny built-in models (deepseek-flash, kimi-k3, glm-5.3, MiniMax, ...) via the local Tokeny login with automatic DPoP/PKCE renewal and a credits card."
+    }
+  }
+}
